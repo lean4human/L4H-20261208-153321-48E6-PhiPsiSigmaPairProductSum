@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-153321-48E6-PhiPsiSigmaPairProductSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Write a = φ(n) for Euler’s totient, b = ψ(n) for the Dedekind psi function and c = σ(n) for the sum of the positive divisors of n. For every natural number n ≥ 2 and every natural exponent k ≥ 1, aᵏbᵏ + aᵏcᵏ + bᵏcᵏ ≥ 2(n²−1)ᵏ + (n+1)²ᵏ.",
+          "title": "Lower bound for the sum of powers of pairwise products of φ, ψ and σ",
+          "value": "This bounds the second elementary symmetric expression in the powered values, including the exponent-one boundary."
+        },
+        "zh": {
+          "statement": "对任意自然数 n ≥ 2 和自然数 k ≥ 1，令 a 为欧拉函数 φ(n)，b 为戴德金 ψ(n)，c 为 n 的正因子和 σ(n)。有 aᵏbᵏ + aᵏcᵏ + bᵏcᵏ ≥ 2(n²−1)ᵏ + (n+1)²ᵏ。",
+          "title": "φ、ψ、σ 两两乘积的幂和下界",
+          "value": "给出三个幂值的第二基本对称式的下界，包括 k = 1 的边界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "S. I. Dimitrov",
+          "J. Sándor",
+          "K. Gryszka"
+        ],
+        "locator": "§2, p. 2, introductory bound 3 (Pair product sum)",
+        "path": "README.md",
+        "prior_credit": "Dimitrov credits his earlier papers for low powers in §2. J. Sándor and K. Gryszka, On certain inequalities for φ, ψ, σ and related functions, III (2025) gives the cited bound at Theorem 2, inequality (4), at k = 1 and Theorem 9, inequality (11), for k ≥ 2.",
+        "revision": "ed95646351e6aac824955941d7ea68f139e5870d",
+        "sha256": "7d68fb5e4a398e4110e24c8f15b5ad93ef46b7ab26c9d14cd577457e1e4ec504"
+      },
+      "state": "preparing",
+      "target_digest": "8a25a04085702a35cabeb8599ea28435b5c4776e0869cc7ade893adfc052ab60"
+    }
+  }
 }
