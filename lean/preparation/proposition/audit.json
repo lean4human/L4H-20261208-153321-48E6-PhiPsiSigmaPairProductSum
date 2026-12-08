@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At k=1 the bound is 3N^2+2N-1, supplied by Theorem 2 (4); Theorem 9 supplies k>=2. At n=2,k=1 both sides are 15. Prime inputs give equality. There is no denominator or limiting step.",
+      "clause": "bound",
+      "conclusion": "a^k*b^k+a^k*c^k+b^k*c^k >= 2*(N^2-1)^k+(N+1)^(2*k) matches the three source summands and the exponent 2k on the final base. Commuting the last product does not change the assertion.",
+      "definitions": "a,b,c and N use the section 1 arithmetic functions and real cast, with Dedekind psi given by its prime-power product. Natural exponents remain integral, and all displayed base subtraction is real.",
+      "dependencies": "The target consists of Mathlib function evaluations, prime-factor products, real coercions, multiplication, addition and natural powers. It assumes no ratio conjecture or unsupported theorem as a premise.",
+      "hypotheses": "The target includes exactly n>=2 and k>=1; it does not assume n prime, restrict k to two, or include k=0.",
+      "nonvacuity": "n=2,k=1 satisfy the actual hypotheses and produce 3+3+9=2*3+9.",
+      "quantifiers": "For all n,k : Nat with 2<=n and 1<=k, matching the union of the source k=1 case and all k>=2 cases.",
+      "scope_and_credit": "The manuscript retains Dimitrov's account of earlier low-power work and identifies Sandor-Gryszka Theorem 2 and Theorem 9 for the two exponent ranges. The target is the recalled endpoint bound, not an assertion of new authorship or the stronger refinement chain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "02dda90b02dce2b53ebc1ae04feff546f627ea2f2d4474b42729312d06e44d7a",
+  "repository": "lean4human/L4H-20261208-153321-48E6-PhiPsiSigmaPairProductSum",
+  "reviewer_operation": "site-review-a32_PA6AQhgaie1WvX4sPphZEhlhC9MUfakpfi-5J-k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The full manuscript specifies n>=2,k>=1, all three pairwise powered products, the complete bound and both literature cases covering the exponent boundary. The complete Lean target contains precisely these terms. The one bound clause is the entire recalled inequality, with exact excerpt and fragment matches in the assigned strings. No claim is made that the stronger intermediate bound of the cited paper is included. Recomputed both exact UTF-8 digests including final newlines.",
+  "source_digest": "7d68fb5e4a398e4110e24c8f15b5ad93ef46b7ab26c9d14cd577457e1e4ec504",
+  "target_id": "proposition"
+}
